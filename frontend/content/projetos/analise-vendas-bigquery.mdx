@@ -1,0 +1,34 @@
+---
+title: "Analise de Vendas no BigQuery"
+descricao: "Projeto analitico para identificar padroes de conversao e margem por canal."
+tecnologias: ["SQL", "BigQuery", "dbt", "Looker Studio"]
+status: "Concluido"
+github: "https://github.com/arthur/analise-vendas-bigquery"
+periodo: "Abr 2024 - Jun 2024"
+---
+
+## Objetivo
+
+Construir um mart analitico com visao unificada de funil comercial para suportar decisoes de investimento em canais.
+
+## Contexto
+
+O time de growth nao possuia visibilidade de CAC e margem por campanha com granularidade diaria. O ciclo de decisao era semanal e baseado em estimativas.
+
+## Arquitetura
+
+- Modelagem em camadas `staging`, `intermediate` e `marts` com dbt
+- Agregacoes no BigQuery para performance de consultas
+- Exposicao de paineis no Looker Studio com filtros por canal, produto e regiao
+
+## Resultados alcancados
+
+- Aumento de 18% na taxa de conversao de campanhas otimizadas
+- Reducao de 22% no CAC medio em 60 dias
+- Dashboards atualizados automaticamente 6 vezes ao dia
+
+## Aprendizados
+
+- Definir metricas canônicas no inicio evita disputas sobre numeros
+- Testes de qualidade no dbt reduziram regressao em transformacoes criticas
+- Materializacoes incrementais equilibraram custo e latencia de entrega

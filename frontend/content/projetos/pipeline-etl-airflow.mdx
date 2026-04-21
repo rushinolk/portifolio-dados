@@ -1,0 +1,35 @@
+---
+title: "Pipeline ETL com Airflow"
+descricao: "Pipeline de ingestao e transformacao diaria para consolidar dados de vendas e marketing."
+tecnologias: ["Python", "Apache Airflow", "BigQuery", "Docker"]
+status: "Concluido"
+github: "https://github.com/arthur/pipeline-etl-airflow"
+periodo: "Jan 2024 - Mar 2024"
+---
+
+## Objetivo
+
+Centralizar dados de vendas, campanhas e CRM em um modelo analitico unico para reduzir o tempo de fechamento de indicadores semanais.
+
+## Contexto
+
+A area de negocio dependia de planilhas manuais e extracoes ad-hoc. O processo consumia cerca de 9 horas por semana e gerava divergencias entre equipes.
+
+## Arquitetura
+
+- Ingestao de fontes REST e CSV com Python
+- Orquestracao de DAGs no Airflow
+- Armazenamento bruto e curado no BigQuery
+- Camada de regras de qualidade com testes de consistencia
+
+## Resultados alcancados
+
+- Reducao de 9h para 1h no processo semanal de consolidacao
+- Queda de 72% em inconsistencias de dimensoes de cliente
+- Disponibilizacao de datasets padronizados para BI em D+0
+
+## Aprendizados
+
+- A modelagem incremental foi essencial para manter custo controlado no BigQuery
+- Alertas ativos por SLA melhoraram a confiabilidade operacional
+- Documentacao de contratos de dados reduziu retrabalho entre times
